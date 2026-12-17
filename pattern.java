@@ -1,22 +1,22 @@
 // Pattern-1
-// public class Main {
-//     public static void main(String[] args) {
+public class Main {
+    public static void main(String[] args) {
 
-//         int n = 4;
+        int n = 4;
 
-//         for(int row = 1; row <= n; row++) {
+        for(int row = 1; row <= n; row++) {
 
-//             //for each row -> n columns
-//             for(int col = 1; col <= n; col++) {
-//                 //print star
-//                 System.out.print("* ");
-//             }
+            //for each row -> n columns
+            for(int col = 1; col <= n; col++) {
+                //print star
+                System.out.print("* ");
+            }
 
-//             //Move to next line or row
-//             System.out.println();
-//         }
-//     }
-// }
+            //Move to next line or row
+            System.out.println();
+        }
+    }
+}
 
 
 // Pattern-2

@@ -192,3 +192,26 @@
 //     }
 // }
 
+
+// Count the number of vowels and consonants in a given string.
+public class Array {
+    public static void main(String[] args) {
+        String s = "hello world";
+        char[] ch = s.toCharArray();
+
+        int vowels = 0;
+        int consonants = 0;
+
+        for(int i = 0; i < ch.length; i++) {
+            if(ch[i] == 'a' || ch[i] == 'e' || ch[i] == 'i' || ch[i] == 'o' || ch[i] == 'u') {
+                vowels++;
+            }
+            else if(ch[i] >= 'a' && ch[i] <= 'z') {
+                consonants++;
+            }
+        }
+        System.out.println("Vowels = " + vowels);
+        System.out.println("Consonants = " + consonants);
+    }
+}
+
